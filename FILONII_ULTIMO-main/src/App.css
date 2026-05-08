@@ -1,0 +1,116 @@
+/* src/App.css */
+
+/*
+  Primero, define la fuente directamente aquí.
+  Asegúrate de que la ruta a tu archivo .ttf sea correcta.
+*/
+@font-face {
+  font-family: 'Arimo';
+  src: url('./Arimo-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/*
+  Luego, aplica la fuente a la etiqueta body para que
+  todos los elementos en la página la hereden.
+*/
+body {
+  font-family: 'Arimo', sans-serif;
+}
+
+/*
+  El resto de tu código CSS original
+*/
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  transition: all 0.2s linear;
+}
+
+:root {
+  --text-color: #000000;
+  --text-color2: #000000;
+  --bg-color: #ffffff;
+  --gris: white;
+  --gris2: white;
+  --color1: white;
+  --color2: white;
+  --color3: white;
+  --blanco: #000000;
+  --input: #ffffff;
+  --loading: #000000;
+}
+
+h2, h3, h4, h5 {
+  color: var(--text-color);
+}
+
+a {
+  text-decoration: none;
+}
+
+html, body {
+  background-color: white;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+a, .detail-contain img, p, .modalNav, #SwiperSlide-scroll-products, .categoriasInputs input, .cardProdcutSelected, .cardProdcutmasVendido, .cartIconFixed, .inputsGrap {
+  opacity: 0;
+  animation: slideFromLeft 1s ease-in-out forwards;
+  -webkit-animation: slideFromLeft 1s ease-in-out forwards;
+}
+
+.modaldashboard {
+  opacity: 0;
+  animation: slideUp 0.4s ease-in-out forwards;
+  -webkit-animation: slideUp 0.4s ease-in-out forwards;
+}
+
+@keyframes slideFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20%);
+    -webkit-transform: translateX(-20%);
+    -moz-transform: translateX(-20%);
+    -ms-transform: translateX(-20%);
+    -o-transform: translateX(-20%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideFromCenter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 10;
+    transform: translateY(0%);
+    -webkit-transform: translateY(0%);
+    -moz-transform: translateY(0%);
+    -ms-transform: translateY(0%);
+    -o-transform: translateY(0%);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 10;
+    transform: translateY(-3%);
+    -webkit-transform: translateY(-3%);
+    -moz-transform: translateY(-3%);
+    -ms-transform: translateY(-3%);
+    -o-transform: translateY(-3%);
+  }
+}

@@ -1,0 +1,14 @@
+
+@media (max-width: 700px){
+    .demo{
+        background-color: var(--gris);       
+    }
+    .section-bg-color{
+        background-color: var(--color1);
+       
+    }
+    .espaciobg{
+        height: 4rem;
+        background-color: var(--blanco);
+    }
+}

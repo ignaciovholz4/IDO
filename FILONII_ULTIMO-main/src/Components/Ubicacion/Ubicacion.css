@@ -1,0 +1,141 @@
+.ido-ubicacion-section {
+    background-color: #FFFFFF;
+    padding: 100px 10%;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.ido-ubicacion-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.ido-ubicacion-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 80px;
+    align-items: center;
+}
+
+/* Badge Superior */
+.ido-badge {
+    color: #851f1c; /* Rojo Branding */
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.ido-section-title {
+    font-size: 48px;
+    font-weight: 900;
+    color: #000;
+    margin-bottom: 25px;
+    line-height: 1;
+}
+
+.ido-section-desc {
+    color: #666;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+/* Lista de contacto minimalista */
+.ido-contact-list {
+    margin-bottom: 40px;
+}
+
+.ido-contact-item {
+    margin-bottom: 25px;
+    border-left: 2px solid #F2F2F2;
+    padding-left: 20px;
+}
+
+.ido-contact-label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #AAA;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.ido-contact-item p {
+    font-size: 18px;
+    font-weight: 600;
+    color: #222;
+    margin: 0;
+}
+
+/* Horarios */
+.ido-horarios-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #F9F9F9;
+    padding: 15px 25px;
+    border-radius: 4px;
+    font-size: 14px;
+    color: #444;
+    font-weight: 500;
+    margin-bottom: 40px;
+}
+
+/* Botón Estilo IDO */
+.ido-btn-maps {
+    background-color: #000;
+    color: #FFF;
+    border: none;
+    padding: 20px 40px;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: 0.3s;
+}
+
+.ido-btn-maps:hover {
+    background-color: #851f1c;
+    transform: translateY(-3px);
+}
+
+/* Mapa */
+.ido-map-wrapper {
+    width: 100%;
+    height: 600px;
+    background-color: #F2F2F2;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 40px 100px rgba(0,0,0,0.08);
+}
+
+.ido-iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    filter: grayscale(1) contrast(1.2) opacity(0.9); /* Efecto mapa elegante */
+    transition: 0.5s;
+}
+
+.ido-map-wrapper:hover .ido-iframe {
+    filter: grayscale(0);
+}
+
+/* Mobile */
+@media (max-width: 1024px) {
+    .ido-ubicacion-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+    
+    .ido-section-title {
+        font-size: 36px;
+    }
+    
+    .ido-map-wrapper {
+        height: 400px;
+    }
+}

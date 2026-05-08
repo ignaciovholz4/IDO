@@ -1,0 +1,192 @@
+:root {
+    --ido-black: #000000;
+    --ido-red: #FF0006;
+    --ido-gray-light: #F2F2F2;
+    --ido-white: #FFFFFF;
+}
+
+.ido-light-interactive {
+    background-color: var(--ido-white);
+    padding: 100px 0;
+    position: relative;
+    overflow: hidden;
+    font-family: 'Nudista', sans-serif;
+    text-transform: uppercase;
+}
+
+.ido-binary-light {
+    position: absolute;
+    top: 10%;
+    left: -5%;
+    font-size: 12rem;
+    font-weight: 900;
+    color: var(--ido-black);
+    opacity: 0.02; /* Casi invisible, efecto textura */
+    pointer-events: none;
+}
+
+.ido-interactive-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 80px;
+    position: relative;
+    z-index: 2;
+}
+
+/* PANEL IZQUIERDO */
+.ido-label {
+    color: var(--ido-red);
+    font-weight: 800;
+    letter-spacing: 4px;
+    font-size: 0.75rem;
+    margin-bottom: 30px;
+    display: block;
+}
+
+.ido-tabs-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.ido-tab-btn {
+    background: var(--ido-gray-light);
+    border: none;
+    padding: 30px;
+    text-align: left;
+    cursor: pointer;
+    position: relative;
+    transition: 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+    display: flex;
+    flex-direction: column;
+}
+
+.ido-tab-btn.active {
+    background: var(--ido-black);
+    color: white;
+    transform: scale(1.05);
+}
+
+.tab-indicator {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 0;
+    background: var(--ido-red);
+    transition: 0.3s;
+}
+
+.ido-tab-btn.active .tab-indicator {
+    width: 8px;
+}
+
+.tab-name {
+    font-size: 1.8rem;
+    font-weight: 900;
+}
+
+.tab-tag {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    opacity: 0.6;
+}
+
+/* DISPLAY DERECHO */
+.ido-data-display {
+    background: var(--ido-gray-light);
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.display-title {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.display-desc {
+    text-transform: none;
+    font-size: 1.1rem;
+    opacity: 0.7;
+    margin-bottom: 40px;
+}
+
+/* ESTADÍSTICAS */
+.display-stats {
+    margin-bottom: 40px;
+}
+
+.stat-progress-group {
+    margin-bottom: 20px;
+}
+
+.stat-info {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 900;
+    font-size: 0.8rem;
+    margin-bottom: 8px;
+}
+
+.progress-bar-bg {
+    height: 4px;
+    background: #ddd;
+    width: 100%;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    transition: width 1s ease-out;
+}
+
+/* FOOTER */
+.features-inline {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.feature-pill {
+    background: white;
+    padding: 8px 15px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    border: 1px solid #ddd;
+}
+
+.ido-btn-black {
+    background: var(--ido-black);
+    color: white;
+    text-decoration: none;
+    padding: 20px 40px;
+    font-weight: 900;
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    transition: 0.3s;
+}
+
+.ido-btn-black:hover {
+    background: var(--ido-red);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .ido-interactive-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .ido-data-display {
+        padding: 30px;
+    }
+
+    .display-title {
+        font-size: 2rem;
+    }
+}

@@ -1,0 +1,125 @@
+:root {
+  --ido-black: #000000;
+  --ido-red: #FF0006;
+  --ido-white: #FFFFFF;
+}
+
+.ido-cero-km-section {
+  background-color: var(--ido-black);
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  border-top: 2px solid #1a1a1a;
+}
+
+.ido-binary-watermark {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  font-size: 15rem;
+  font-weight: 900;
+  color: var(--ido-white);
+  opacity: 0.03; /* Muy sutil */
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.ido-cero-km-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 5%;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.ido-cero-km-content {
+  max-width: 700px;
+}
+
+.ido-pre-title {
+  color: var(--ido-red);
+  font-weight: 800;
+  letter-spacing: 5px;
+  font-size: 0.8rem;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.ido-cero-km-title {
+  color: var(--ido-white);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  line-height: 1;
+  font-family: 'Nudista', sans-serif;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+.text-red {
+  color: var(--ido-red);
+}
+
+.ido-cero-km-p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+  text-transform: none; /* Para legibilidad */
+  line-height: 1.6;
+}
+
+.ido-btn-main {
+  background-color: var(--ido-red);
+  color: var(--ido-white);
+  text-decoration: none;
+  padding: 20px 40px;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+  border: none;
+  text-transform: uppercase;
+}
+
+.ido-btn-main:hover {
+  background-color: var(--ido-white);
+  color: var(--ido-black);
+  transform: translateX(10px);
+}
+
+/* Detalle de diseño lateral (Rojo) */
+.ido-side-accent {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 10px;
+  background-color: var(--ido-red);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .ido-cero-km-section {
+    padding: 80px 0;
+    text-align: center;
+  }
+  
+  .ido-cero-km-content {
+    margin: 0 auto;
+  }
+
+  .ido-cero-km-title {
+    font-size: 2.2rem;
+  }
+  
+  .ido-btn-main {
+    width: 100%;
+    justify-content: center;
+  }
+}

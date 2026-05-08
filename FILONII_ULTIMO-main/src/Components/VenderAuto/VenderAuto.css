@@ -1,0 +1,144 @@
+/* VenderAuto.css */
+.vender-auto-section {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    padding: 4rem 2rem;
+    margin-top: -45px;
+}
+
+.vender-auto-container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.vender-auto-title {
+    font-size: 45px !important;
+    font-weight: 700;
+    color: #00416A;
+    margin-top: 12px;
+    margin-bottom: 4.9rem;
+    position: relative;
+    font-family: 'Speed', sans-serif;
+}
+
+.vender-auto-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, #0c71cf, #4CAF50);
+    border-radius: 2px;
+}
+
+.vender-auto-benefits {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.benefit-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    text-align: left;
+}
+
+.benefit-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+.benefit-icon {
+    font-size: 1.5rem;
+    color: #00416A  ; /* Color de icono azul */
+    min-width: 24px;
+}
+
+.benefit-item span {
+    font-size: 18px;
+    color: #555;
+    font-weight: 500;
+    line-height: 1.4;
+    font-family: 'arimo', sans-serif !important;
+}
+
+.vender-auto-btn {
+    display: inline-block;
+    background-color: #00416A; /* Color de fondo del botón azul oscuro */
+    color: white; /* Color de texto blanco */
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: 2px solid #00416A; /* Borde para el efecto hover */
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(12, 113, 207, 0.3);
+    margin-bottom: 40px;
+}
+
+.vender-auto-btn:hover {
+    background-color: white; /* Color de fondo blanco en hover */
+    color: #00416A; /* Color de texto azul en hover */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(12, 113, 207, 0.4);
+}
+
+.vender-auto-btn:active {
+    transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .vender-auto-section {
+        padding: 2rem 1rem;
+    }
+    
+    .vender-auto-title {
+        font-size: 35px !important;
+        margin-bottom: 2rem;
+    }
+    
+    .vender-auto-benefits {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .benefit-item {
+        padding: 1rem;
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+    
+    .benefit-icon {
+        font-size: 2rem;
+    }
+    
+    .vender-auto-btn {
+        padding: 0.8rem 2rem;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .vender-auto-title {
+        font-size: 1.5rem;
+        margin-top: 27px;
+        margin-bottom: 60px;
+    }
+    
+    .benefit-item span {
+        font-size: 17px;
+    }
+}

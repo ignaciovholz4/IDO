@@ -1,0 +1,123 @@
+/* NAVBAR PRINCIPAL */
+.ido-header {
+    background-color: #000000;
+    height: 80px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid #FF0006; /* Línea de acento IDO */
+}
+
+.ido-nav-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ido-logo img {
+    height: 45px;
+    width: auto;
+    /* Si el logo tiene fondo blanco, puedes usar filter: brightness(0) invert(1) para que sea blanco sobre negro */
+}
+
+/* MENÚ DESKTOP */
+.ido-desktop-menu {
+    display: flex;
+    gap: 35px;
+}
+
+.ido-nav-link {
+    color: #F2F2F2; /* Blanco Técnico según manual */
+    text-decoration: none;
+    font-family: 'Nudista', sans-serif;
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: 0.3s ease;
+    padding: 8px 0;
+    position: relative;
+}
+
+.ido-nav-link:hover, 
+.ido-nav-link.active {
+    color: #FF0006; /* Rojo IDO */
+}
+
+/* Indicador de página activa */
+.ido-nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #FF0006;
+}
+
+/* MOBILE CONTROLS */
+.ido-nav-toggle {
+    display: none;
+    color: #fff;
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+.ido-nav-spacer {
+    height: 40px;
+}
+
+/* MOBILE MENU (MODAL) */
+.ido-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.9);
+    z-index: 1100;
+}
+
+.ido-modal-nav {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 80%;
+    height: 100%;
+    background-color: #F2F2F2;
+    outline: none;
+    padding: 40px;
+}
+
+.ido-mobile-links {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.ido-mobile-links a {
+    text-decoration: none;
+    color: #000;
+    font-family: 'Nudista', sans-serif;
+    font-weight: 900;
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.ido-mobile-links a:active {
+    color: #FF0006;
+}
+
+@media (max-width: 992px) {
+    .ido-desktop-menu { display: none; }
+    .ido-nav-toggle { display: block; }
+}

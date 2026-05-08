@@ -1,0 +1,229 @@
+#swiper_container {
+   width: 100vw;          /* Ocupa todo el ancho de la pantalla */
+   height: 70vh;          /* Altura deseada */
+   margin: 0;
+   padding: 0;
+   border-radius: 0;      /* Sin bordes redondeados */
+   overflow: hidden;      /* Previene desbordes visibles */
+   margin-top: -15px;
+}
+
+.banner-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.catalog-button-container {
+    position: absolute;    /* Cambiado de initial a absolute */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);  /* Centrado perfecto */
+    z-index: 50;          /* Menor que el navbar (z-index: 100) pero mayor que el contenido */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: -20px;
+}
+
+.catalog-content {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.catalog-title {
+    font-size: 48px;
+    font-weight: 900;
+    margin: 0;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    letter-spacing: 3px;
+    font-family: 'Arial Black', Arial, sans-serif;
+}
+
+.catalog-subtitle {
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0;
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+    font-style: italic;
+    line-height: 1.4;
+    margin-top: 20px;
+}.catalog-button {
+    background: #002B5B; /* Azul oscuro */
+    color: #ffffff;      /* Letras blancas */
+    border: none;
+    border-color: white;
+    padding: 15px 40px;
+    font-size: 17px;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 40px;
+    width: 450px;
+    height: 50px;
+    position: relative; /* necesario para el efecto ::after */
+    overflow: hidden;
+    font-family: 'speed', sans-serif;
+}
+
+/* Hover desktop */
+.catalog-button:hover {
+    background: #ffffff;  
+    color: #002B5B;       
+    border: 2px solid #002B5B;
+}
+
+/* Brillo al pasar el mouse */
+.catalog-button::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.2);
+    transform: skewX(-20deg);
+    transition: all 0.5s ease;
+}
+
+.catalog-button:hover::after {
+    left: 200%;
+}
+
+/* 📱 Versión mobile */
+@media (max-width: 768px) {
+    .catalog-button {
+        width: 70%;     /* ocupa casi todo el ancho */
+        max-width: 320px; /* límite para que no quede gigante */
+        height: auto;
+        font-size: 10px;
+    }
+    
+}
+
+.catalog-logo {
+  margin-top: 35px;
+  width: 350px;   /* Ajustá el ancho que quieras */
+  height: auto;   /* Mantiene proporción */
+  margin-bottom: 2px;
+}
+/* Media Query: Oculta el logo en pantallas pequeñas (móviles) */
+@media (max-width: 768px) {
+  .catalog-logo {
+    /* La propiedad clave para ocultar la imagen */
+    display: none !important; 
+  }
+}
+.catalog-button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 10px rgba(181, 66, 66, 0.3);
+}
+
+/* Cuando está en loading */
+.loadingBanner {
+    position: relative;   /* Añadido para contener el positioning absoluto */
+    width: 100vw;
+    height: 70vh;
+    border-radius: 0;
+    background: linear-gradient(90deg, #e8e6e6, #fff, #fff);
+    background-size: 400% 400%;
+    animation: gradientMove 1s linear infinite;
+    -webkit-animation: gradientMove 1s linear infinite;
+}
+
+.loadingBanner .catalog-button-container {
+    position: absolute;   /* Cambiado de initial a absolute también para el loading */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 50;
+}
+
+#SwiperSlide-scroll {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+}
+
+#SwiperSlide-scroll img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;    /* Imagen recortada proporcionalmente */
+    display: block;
+    border-radius: 0;
+}
+
+@media (max-width: 600px) {
+    #SwiperSlide-scroll  {
+
+    }
+}
+
+.BannerContain {
+    padding: 0; /* Sin padding lateral para evitar espacios */
+    padding-top: 4.7rem;
+}
+
+@media (max-width: 700px) {
+    .BannerContain {
+        padding: 0;
+        padding-top: 1rem;
+    }
+
+    #swiper_container {
+        height: 400px;      /* Ajusta altura para mobile */
+        width: 100%;
+        border-radius: 0;
+    }
+
+    .loadingBanner {
+        height: 30vh;
+        width: 100vw;
+        border-radius: 0;
+    }
+
+    .catalog-title {
+        font-size: 32px;
+        letter-spacing: 2px;
+    }
+    
+    /* Media Query: Oculta el logo en pantallas pequeñas (móviles) */
+    @media (max-width: 768px) {
+   
+    .catalog-subtitle {
+        display: none !important; 
+    }
+    .catalog-button{
+        width: 90%;     /* ocupa casi todo el ancho */
+        max-width: 320px; /* límite para que no quede gigante */
+        height: auto;
+        font-size: 12px;
+        margin-bottom: -300px;
+    }
+    }
+    
+    .catalog-button {
+        padding: 12px 25px;
+        font-size: 12px;
+        letter-spacing: 0.5px;
+    }
+    
+    .catalog-content {
+        gap: 12px;
+    }
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 100% 50%; }
+}

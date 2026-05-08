@@ -1,0 +1,681 @@
+.ProductsContain{
+    padding: 50px 10%;
+    width: 100%;
+    min-height: 60vh;
+}
+.Products{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+    padding-top: 2rem;
+}
+
+.vehiculos-destacados-section {
+    text-align: center;
+    padding: 60px 10% 40px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    margin-bottom: 0;
+}
+
+
+
+.vehiculos-destacados-title {
+    font-size: 45px !important;
+    color: #00416A;
+    margin: 0 0 20px 0;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-family: 'Nudista', sans-serif;
+}
+
+/* Ajustes para dispositivos móviles (ancho máximo de 768px) */
+@media screen and (max-width: 768px) {
+    .vehiculos-destacados-title {
+        font-size: 35px !important; /* Nuevo tamaño de fuente para móviles */
+        letter-spacing: 0px; /* Restablece el espaciado para mejor legibilidad */
+    }
+}
+
+/* MEDIA QUERY: Aplica estos estilos cuando el ancho de la pantalla sea de 768px o menos */
+@media screen and (max-width: 768px) {
+    .vehiculos-destacados-title {
+    font-size: 24px; /* Cambia el tamaño de la letra a 24px para móviles */
+    }
+}
+
+.vehiculos-destacados-subtitle {
+    font-size: 20px;
+    color: grey;
+    margin: 0;
+    font-weight: 400;
+    opacity: 0.8;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.4;
+    font-style: italic;
+    font-family: 'Arimo', sans-serif !important;
+    white-space: nowrap; /* 🔥 evita los saltos de línea */
+}
+
+
+/* Ajustes para dispositivos móviles (ancho máximo de 768px) */
+@media screen and (max-width: 768px) {
+    .vehiculos-destacados-subtitle {
+        font-size: 18px; /* Tamaño de fuente más pequeño para móviles */
+        opacity: 1; /* Aumenta la opacidad para mejorar la legibilidad */
+    }
+}
+
+.vehiculos-subtitle {
+    font-size: 24px;
+    color: var(--text-color2);
+    margin: 0;
+    font-weight: 600;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+    line-height: 1.4;
+    font-style: italic;
+}
+
+.swiper-container-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.swiper-button-prev-custom,
+.swiper-button-next-custom {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 45px;
+    background: linear-gradient(#6a0400);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(181, 66, 66, 0.3);
+}
+
+.swiper-button-prev-custom {
+    left: -34px;
+    width: 40px;
+    height: 40px;
+    background-color: #6a0400;
+}
+
+.swiper-button-next-custom {
+    right: -30px;
+    width: 40px;
+    height: 40px;
+    background-color: #6a0400;
+}
+
+.swiper-button-prev-custom:hover,
+.swiper-button-next-custom:hover {
+    background: linear-gradient(#6a0400);
+    transform: translateY(-50%) scale(1.1);
+    box-shadow: 0 6px 20px #6a0400;
+}
+
+.swiper-button-prev-custom svg,
+.swiper-button-next-custom svg {
+    color: white;
+    font-size: 18px;
+}
+.categoriaProductos{
+    display: flex;
+    gap: 2rem;
+    width: 100%;
+}
+.cardProdcut{
+    display: flex;
+    overflow: hidden;
+    width: 23rem;
+    height: 8rem;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.073);
+    background-color: var(--blanco);
+   
+}
+.cardProdcutSelected{
+    display: flex;
+    width: 25rem;
+    height: 10rem;
+    border-radius: 20px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.073);
+    background-color: white;
+    padding: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+   
+}
+
+/* Products.css */
+
+#SwiperSlide-scroll-products-masvendidos {
+    /* Esto añade espacio a la derecha de cada slide. */
+    /* Aumentar este valor separará más las cartas. */
+    margin-right: 30px !important; /* El !important puede ser necesario para anular estilos predeterminados de Swiper */
+    width: auto !important; /* Asegúrate de que el ancho sea automático para que el margin funcione bien si el slide está ajustado al contenido */
+}
+
+.cardProdcutmasVendido {
+    /* Si quieres un poco de margen interno para que la sombra no se corte */
+    padding: 5px; 
+}
+
+/* Si prefieres usar el CSS que controla el espacio entre slides por defecto en Swiper */
+/*
+.swiper-wrapper {
+    gap: 30px; 
+}
+*/
+.cardProdcutmasVendido{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    height: 28rem;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.073);
+    background-color: white;
+    position: relative;
+    margin-left: 15px;
+    width: 18rem;
+}
+
+
+.masVendido{
+    position: absolute;
+    background-color: var(--color1);
+    padding: 6px;
+    color: var(--blanco);
+    border-radius: 2px;
+   font-size: 13px;
+}
+.iconCard{
+    position: absolute;
+    top: 78%;
+    left: 90%;
+    background-color: var(--color1);
+    color: var(--blanco);
+    padding: 3px;
+    border-radius: 3px;
+    font-size: 12px;
+    
+}
+.cardProdcutmasVendido  img{
+    width: 100%;
+    height: 16rem;
+    object-fit: cover;
+   
+    
+}
+.cardProdcut  img{
+    width: 8rem;
+    height: 8rem;
+    object-fit: cover;
+}
+.cardProdcutSelected  img{
+    width: 9rem;
+    height: 9rem;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-right: 3px;
+}
+.cardText{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: space-between;
+}
+.cardText h4{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 20ch;
+    font-weight: bold;
+    font-size: 30px;
+    color: var(--text-color2);
+    font-family: 'Nudista', sans-serif;
+    margin-top: 10px;
+    color: #00416A;
+}
+.cardText h5{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 40ch;
+    font-weight: bold;
+    font-size: 24px;
+    color: black;
+    font-family: 'arimo', sans-serif;
+}
+.cardText span{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 27ch;
+    font-weight: 400;
+    font-size: 17px;
+    color: var(--text-color2);
+    font-family: 'arimo', sans-serif;
+}
+.fixed {
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    padding: 0px 10%;
+    background-color: white;
+  }
+  .categoriasInputs{
+    display: flex;
+    align-items: center;
+    overflow-x: scroll;
+    padding-top: 1rem;
+    gap: 2rem;
+    padding-bottom: 10px;
+  }
+  .categoriasInputs::-webkit-scrollbar{
+ 
+    background-color: transparent;
+    width: 5px;
+    height: 5px;
+}
+ 
+.categoriasInputs::-webkit-scrollbar-thumb {
+    background-color: var(--color1);
+    width: 5px;
+    height: 5px;
+    border-radius: 10px;
+}
+/* Estilos para la caja contenedora de los botones */
+.categoriasInputs {
+    /* Mantenemos los estilos de display y espaciado */
+    display: flex;
+
+}
+
+/* Estilos para los botones individuales */
+.categoriasInputs input {
+    border: none;
+    padding: 10px 20px 10px;
+    font-size: 13px;
+    font-weight: bold;
+    color: var(--text-color2);
+    border-radius: 20px;
+}
+
+  #swiper_container_products{
+    margin-top:30px;
+    width: 100%;
+  
+  }
+  #SwiperSlide-scroll-products{
+    width: 23rem;
+    margin: 1rem 1rem 2rem 1rem;
+  
+  }
+  #SwiperSlide-scroll-products-masvendidos{
+    width: 20rem;
+    margin: 1rem 1rem 2rem 1rem;
+  }
+  .categoriSection{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+   
+  
+}
+.espacio{
+    height: 100vh;
+}
+
+
+.modalText{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: var(--blanco);
+    border-radius: 20px 20px;
+    margin-top: -2rem;
+    z-index: 2;
+    overflow-y: scroll;
+    height: 40vh;
+    
+}
+.modalText::-webkit-scrollbar{
+    width: 5px;
+    height: 5px;
+    cursor: pointer;
+    background-color: transparent;
+    
+   
+}
+ 
+.modalText::-webkit-scrollbar-thumb {
+    background-color: var(--color1);
+    border-radius: 10px;
+}
+.modalText p,h2{
+    color: var(--text-color2);
+    white-space: pre-line;
+}
+.modalText h5{
+    color: var(--color1);
+    font-size: 20px;
+}
+.modal-content-detail{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+   
+}
+.modal-detail{
+    top: 0;
+    background-color: var(--blanco);
+    width: 30%;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    border: none;
+    overflow: hidden;
+}
+.overlay-detail {
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.333); 
+    z-index: 999; 
+}
+
+#SwiperSlide-scroll-img{
+    display: flex;
+    width: 100%;
+}
+#swiper_container_Imgs{
+    width: 100%;
+    height: 40vh;
+}
+#swiper_container_Imgs img{
+    width: 100%;
+    object-fit: cover;
+
+}
+.deFlexCart{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-left: 2rem;
+    margin-top: 1rem;
+}
+.deFlexGoTocart{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    width: 100%;
+    bottom: 0;
+    width: 100%;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    margin-top: -20px;
+}
+.deFlexCart button{
+    color: var(--blanco);
+    background-color: var(--color1);
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 4px 8px;
+    
+}
+.btnAdd{
+    padding: 12px 20px;
+    color: var(--blanco);
+    background-color: var(--color1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    font-size: 17px;
+    cursor: pointer;
+    box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.196);
+    border-radius: 10rem;
+    gap: 10px;
+    width: 10rem;
+}
+.categoriSectionSelected{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    width: 100%;
+    padding-top: 2rem;
+}
+.cardTextSelected{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 30px;
+}
+.cardTextSelected h4{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 20ch;
+    font-weight: 500;
+    font-size: 22px;
+    color: #00416A;
+    font-family: 'Nudista', sans-serif;
+}
+.cardTextSelected h5{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 40ch;
+    font-weight: bold;
+    font-size: 20px;
+    color: black;
+    font-family: 'arimo', sans-serif;
+}
+.cardTextSelected span{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 25ch;
+    font-weight: 400;
+    font-size: 14px;
+    color: var(--text-color2);
+    font-family: 'arimo', sans-serif;
+}
+.itemsDetail {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.itemsDetail label{
+    display: flex;
+    gap: 2px;
+    align-items: center;
+    background-color: var(--gris);
+    border-radius: 2px;
+    padding: 10px;
+   
+}
+.deFLexPrice{
+    display: flex;
+    gap: 20px;
+    
+}
+.precioTachado {
+    text-decoration: line-through;
+    color: var(--text-color2)!important;
+  
+  }
+
+.deFlexTitlesection{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 2%;
+    align-items: center;
+    
+}
+.deFlexTitlesection h3{
+    font-weight: 500;
+   color: var(--text-color2);
+}
+.deFlexTitlesection button{
+    background-color: transparent;
+    border: none;
+    color: var(--color1);
+}
+@media (max-width: 700px){
+    .iconCard{
+        top: 72%;
+    }
+    .overlay-detail {
+        justify-content: flex-end;
+        align-items:flex-end;
+       
+    }
+    .modal-detail{
+        width: 100%;
+        height: 100%;
+        border-radius: 0;
+}
+    
+    .deFlexTitlesection{
+    
+    padding: 0 4%;
+  
+}
+.deFlexTitlesection h3{
+    font-size: 17px;
+}
+    .fixed {
+        padding: 0px 2%;
+        background-color: var(--blanco)!important;
+      }
+     
+      .categoriasInputs input{
+        padding: 10px 20px 8px ;
+        font-size: 14px;
+        background-color: var(--gris2);
+      }
+      
+      .categoriasInputs{
+        background-color: transparent;
+        padding: 0px 3%;
+        padding-top: 10px;
+        padding-bottom: 0;
+        gap: 10px;
+      }
+    #swiper_container_products{
+        width: 100%;
+        padding: 0px 3% ;
+        margin-top:40px;
+
+      }
+    #SwiperSlide-scroll-products{
+        width: 19rem;
+        margin: 0rem 1rem 1rem 0rem;
+      }
+
+      #SwiperSlide-scroll-products-masvendidos{
+        width: 10rem;
+        margin: 0rem 1rem 1rem 0rem;
+      }
+      #swiper_container_Imgs{
+        height: 20rem;
+    }
+
+      .cardProdcutmasVendido{
+        width: 13rem;
+        height: 20rem;
+    }
+    .cardProdcutSelected  img{
+        width: 5rem;
+        height: 5rem;
+    }
+    .categoriSectionSelected{
+        gap: 1rem;
+        padding: 2%;
+        flex-wrap:initial;
+        flex-direction: column;
+        width: 100%;
+       
+    }
+    .cardProdcutSelected{
+        width: 100%;
+        height: 7.5rem;
+        background-color: transparent;
+        box-shadow: none;
+        border-radius: 0;
+        border-bottom: 1px solid var(--gris2);
+        align-items: center;
+}
+
+ 
+    .cardProdcut{
+        flex-direction: row;
+        width: 19rem;
+        height: 11rem;
+    }
+
+    .cardProdcut img{
+        width: 6rem;
+        height: 6rem;
+        object-fit: cover;
+        
+    }
+    .cardText h4{
+        max-width: 15ch;
+        font-size: 16px;
+    }
+    .cardText h5{
+      
+        max-width: 25ch;
+        
+    }
+    .cardText span{
+      
+        max-width: 20ch;
+    }
+    
+    .Products{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+       padding: 0;
+       padding-top: 10px;
+    }
+    .categoriasInputs::-webkit-scrollbar{
+ 
+        background-color: transparent;
+     
+    }
+     
+    .categoriasInputs::-webkit-scrollbar-thumb {
+        background-color: transparent;
+    }
+    
+}

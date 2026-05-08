@@ -1,0 +1,219 @@
+:root {
+    --ido-black: #000000;
+    --ido-red: #FF0006;
+    --ido-white: #FFFFFF;
+    --ido-gray-dark: #111111;
+}
+
+.ido-dark-hud {
+    background-color: var(--ido-black);
+    color: var(--ido-white);
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+    font-family: 'Nudista', sans-serif;
+    text-transform: uppercase;
+}
+
+.ido-binary-bg {
+    position: absolute;
+    top: 0; left: 0;
+    font-size: 15rem;
+    font-weight: 900;
+    color: var(--ido-white);
+    opacity: 0.03;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.hud-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 0 5%;
+    position: relative;
+    z-index: 2;
+}
+
+/* NAV SYSTEM */
+.hud-nav-system {
+    display: flex;
+    gap: 2px;
+    background: #222;
+    border: 1px solid #333;
+    margin-bottom: 50px;
+}
+
+.nav-block {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    background: var(--ido-black);
+    transition: 0.3s;
+}
+
+.nav-block.active {
+    background: var(--ido-red);
+}
+
+.block-id {
+    font-size: 1.5rem;
+    font-weight: 900;
+    opacity: 0.5;
+}
+
+.nav-block.active .block-id { opacity: 1; }
+
+.m-name { display: block; font-weight: 900; font-size: 1.1rem; }
+.m-sub { font-size: 0.65rem; letter-spacing: 2px; opacity: 0.7; }
+
+/* MAIN GRID */
+.hud-main-core {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 60px;
+}
+
+.text-red { color: var(--ido-red); }
+
+.status-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.pulse-icon {
+    color: var(--ido-red);
+    font-size: 0.8rem;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink { 50% { opacity: 0; } }
+
+.hud-status {
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    color: #666;
+}
+
+.hud-brand-display {
+    font-size: 4rem;
+    font-weight: 900;
+    line-height: 0.9;
+    margin-bottom: 5px;
+}
+
+.hud-subtitle {
+    color: #666;
+    font-size: 1rem;
+    margin-bottom: 40px;
+}
+
+/* SPECS */
+.hud-specs-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.hud-spec-item {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    border-left: 2px solid #222;
+    padding-left: 20px;
+    transition: 0.3s;
+}
+
+.hud-spec-item:hover {
+    border-color: var(--ido-red);
+}
+
+.spec-icon-wrap {
+    font-size: 1.5rem;
+    color: var(--ido-red);
+}
+
+.hud-spec-item h5 { font-weight: 900; margin-bottom: 5px; }
+.hud-spec-item p { font-size: 0.8rem; text-transform: none; opacity: 0.6; }
+
+.ido-btn-red-hud {
+    background: var(--ido-red);
+    color: white;
+    text-decoration: none;
+    padding: 20px 40px;
+    font-weight: 900;
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    transition: 0.3s;
+}
+
+/* VISUAL PANEL */
+.scanner-container {
+    background: var(--ido-gray-dark);
+    height: 400px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #222;
+}
+
+.corner {
+    position: absolute;
+    width: 15px; height: 15px;
+    border: 2px solid var(--ido-red);
+}
+
+.tl { top: 10px; left: 10px; border-right: 0; border-bottom: 0; }
+.tr { top: 10px; right: 10px; border-left: 0; border-bottom: 0; }
+.bl { bottom: 10px; left: 10px; border-right: 0; border-top: 0; }
+.br { bottom: 10px; right: 10px; border-left: 0; border-top: 0; }
+
+.car-scan-img {
+    max-width: 90%;
+    filter: drop-shadow(0 0 20px rgba(255,0,0,0.2));
+}
+
+.scan-effect {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 2px;
+    background: var(--ido-red);
+    box-shadow: 0 0 15px var(--ido-red);
+    animation: scan 3s infinite linear;
+}
+
+@keyframes scan { 0% { top: 0; } 100% { top: 100%; } }
+
+.visual-footer {
+    margin-top: 15px;
+    font-size: 0.6rem;
+    color: #444;
+}
+
+.bar-loader {
+    height: 2px; background: #222; margin-top: 10px;
+}
+
+/* FOOTER LINE */
+.hud-footer-line {
+    margin-top: 80px;
+    border-top: 1px solid #222;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.7rem;
+    color: #444;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+    .hud-main-core { grid-template-columns: 1fr; }
+    .hud-brand-display { font-size: 3rem; }
+}
